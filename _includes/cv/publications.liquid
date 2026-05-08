@@ -3,8 +3,143 @@
 {% endcomment %}
 
 <ul class="card-text font-weight-light list-group list-group-flush">
+  {% comment %} Group entries by category {% endcomment %}
+  {% assign categories = "" | split: "," %}
   {% for entry in entries %}
+    {% if entry.category %}
+      {% unless categories contains entry.category %}
+        {% assign categories = categories | push: entry.category %}
+      {% endunless %}
+    {% endif %}
+  {% endfor %}
+
+  {% comment %} Fixed category order for CV publications {% endcomment %}
+  {% assign ordered_categories = "" | split: "," %}
+  {% assign fixed_category_order = "Journal Papers (First author),Journal Papers (Co-author),International Conferences (First author),International Conferences (Co-author),Domestic Conferences (First author),Domestic Conferences (Co-author),Books" | split: "," %}
+  {% for fixed_category in fixed_category_order %}
+    {% if categories contains fixed_category %}
+      {% assign ordered_categories = ordered_categories | push: fixed_category %}
+    {% endif %}
+  {% endfor %}
+  {% for category in categories %}
+    {% unless ordered_categories contains category %}
+      {% assign ordered_categories = ordered_categories | push: category %}
+    {% endunless %}
+  {% endfor %}
+
+  {% for category in ordered_categories %}
+    {% comment %} Category header {% endcomment %}
+    <li class="list-group-item cv-publication-item">
+      <h6 class="font-weight-bold mb-0">{{ category }}</h6>
+    </li>
+
+    {% comment %} Collect entries for this category and sort by year ascending {% endcomment %}
+    {% assign category_entries = entries | where: "category", category | sort: "year" %}
+
+    {% assign category_bibkeys = "" %}
+    {% for entry in category_entries %}
+      {% if entry.bibkey %}
+        {% if category_bibkeys != "" %}
+          {% assign category_bibkeys = category_bibkeys | append: "|" %}
+        {% endif %}
+        {% assign category_bibkeys = category_bibkeys | append: "@*[key=" | append: entry.bibkey | append: "]" %}
+      {% endif %}
+    {% endfor %}
+
+    {% if category_bibkeys != "" %}
+      <!-- BibTeX entries for this category -->
+      {% bibliography --query {{ category_bibkeys }} --template bib_cv --group_by none --sort_by year --order ascending %}
+    {% endif %}
+
+    {% comment %} Manual YAML entries for this category {% endcomment %}
+    {% for entry in category_entries %}
+      {% if entry.bibkey == nil %}
+        <li class="list-group-item cv-publication-item">
+          <div class="row">
+            {% capture pub_date %}
+              {% if entry.releaseDate %}{{ entry.releaseDate }}{% elsif entry.date %}{{ entry.date }}{% endif %}
+            {% endcapture %}
+
+            {% if pub_date != '' %}
+              <div class="col-xs-2 col-sm-2 col-md-2 text-center">
+                <table class="table-cv">
+                  <tbody>
+                    <tr>
+                      <td>
+                        <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">
+                          {{- pub_date | split: '-' | slice: 0, 1 | join: '' -}}
+                        </span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+                {% if entry.url %}
+                  <h6 class="title font-weight-bold ml-1 ml-md-4">
+                    <a href="{{ entry.url }}">{{ entry.title | default: entry.name }}</a>
+                  </h6>
+                {% elsif entry.title %}
+                  <h6 class="title font-weight-bold ml-1 ml-md-4">{{ entry.title }}</h6>
+                {% endif %}
+
+                {% if entry.publisher %}
+                  <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">
+                    <em>{{ entry.publisher }}</em>
+                  </h6>
+                {% endif %}
+
+                {% if entry.authors %}
+                  <h6 class="ml-1 ml-md-4" style="font-size: 0.9rem">
+                    {% for author in entry.authors %}
+                      {%- if forloop.first -%}{{ author }}{%- else %}, {{ author }}{%- endif -%}
+                    {% endfor %}
+                  </h6>
+                {% endif %}
+
+                {% if entry.summary %}
+                  <p class="ml-1 ml-md-4">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+                {% endif %}
+              </div>
+            {% else %}
+              <div class="col-xs-12 col-sm-12 col-md-12">
+                {% if entry.url %}
+                  <h6 class="title font-weight-bold ml-1 ml-md-4">
+                    <a href="{{ entry.url }}">{{ entry.title | default: entry.name }}</a>
+                  </h6>
+                {% elsif entry.title %}
+                  <h6 class="title font-weight-bold ml-1 ml-md-4">{{ entry.title }}</h6>
+                {% endif %}
+
+                {% if entry.publisher %}
+                  <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">
+                    <em>{{ entry.publisher }}</em>
+                  </h6>
+                {% endif %}
+
+                {% if entry.authors %}
+                  <h6 class="ml-1 ml-md-4" style="font-size: 0.9rem">
+                    {% for author in entry.authors %}
+                      {%- if forloop.first -%}{{ author }}{%- else %}, {{ author }}{%- endif -%}
+                    {% endfor %}
+                  </h6>
+                {% endif %}
+
+                {% if entry.summary %}
+                  <p class="ml-1 ml-md-4">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+                {% endif %}
+              </div>
+            {% endif %}
+          </div>
+        </li>
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+
+  {% for entry in entries %}
+    {% unless entry.category %}
     <li class="list-group-item">
+      <!-- Manual YAML entry without category -->
       <div class="row">
         {% capture pub_date %}
           {% if entry.releaseDate %}{{ entry.releaseDate }}{% elsif entry.date %}{{ entry.date }}{% endif %}
@@ -39,6 +174,14 @@
               </h6>
             {% endif %}
 
+            {% if entry.authors %}
+              <h6 class="ml-1 ml-md-4" style="font-size: 0.9rem">
+                {% for author in entry.authors %}
+                  {%- if forloop.first -%}{{ author }}{%- else %}, {{ author }}{%- endif -%}
+                {% endfor %}
+              </h6>
+            {% endif %}
+
             {% if entry.summary %}
               <p class="ml-1 ml-md-4">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
             {% endif %}
@@ -59,6 +202,14 @@
               </h6>
             {% endif %}
 
+            {% if entry.authors %}
+              <h6 class="ml-1 ml-md-4" style="font-size: 0.9rem">
+                {% for author in entry.authors %}
+                  {%- if forloop.first -%}{{ author }}{%- else %}, {{ author }}{%- endif -%}
+                {% endfor %}
+              </h6>
+            {% endif %}
+
             {% if entry.summary %}
               <p class="ml-1 ml-md-4">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
             {% endif %}
@@ -66,5 +217,6 @@
         {% endif %}
       </div>
     </li>
+    {% endunless %}
   {% endfor %}
 </ul>

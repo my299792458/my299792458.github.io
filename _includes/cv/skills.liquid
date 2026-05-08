@@ -12,6 +12,15 @@
         {{- entry.name -}}
         {%- if entry.level %} ({{ entry.level }}){% endif %}:</strong
       >
+      {% if entry.description or entry.summary %}
+        <div class="skill-description">
+          {% if entry.description %}
+            {{ entry.description | markdownify | remove: '<p>' | remove: '</p>' }}
+          {% else %}
+            {{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}
+          {% endif %}
+        </div>
+      {% endif %}
       {% if entry.keywords %}
         {% for keyword in entry.keywords %}
           {% if forloop.last %}
@@ -28,5 +37,8 @@
 <style>
   .skill-item {
     padding: 0.5rem 0;
+  }
+  .skill-description {
+    margin-top: 0.25rem;
   }
 </style>

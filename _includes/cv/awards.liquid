@@ -27,14 +27,22 @@
           <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
             {% if entry.url %}
               <h6 class="title font-weight-bold ml-1 ml-md-4">
-                <a href="{{ entry.url }}">{{ entry.title }}</a>
+                <a href="{{ entry.url }}">{{ forloop.index }}. {{ entry.title }}</a>
               </h6>
             {% elsif entry.title %}
-              <h6 class="title font-weight-bold ml-1 ml-md-4">{{ entry.title }}</h6>
+              <h6 class="title font-weight-bold ml-1 ml-md-4">{{ forloop.index }}. {{ entry.title }}</h6>
             {% endif %}
 
             {% if entry.awarder %}
               <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.awarder }}</h6>
+            {% endif %}
+
+            {% if entry.authors %}
+              <h6 class="ml-1 ml-md-4" style="font-size: 0.9rem">
+                {% for author in entry.authors %}
+                  {%- if forloop.first -%}{{ author }}{%- else %}, {{ author }}{%- endif -%}
+                {% endfor %}
+              </h6>
             {% endif %}
 
             {% if entry.summary %}
@@ -45,14 +53,22 @@
           <div class="col-xs-12 col-sm-12 col-md-12">
             {% if entry.url %}
               <h6 class="title font-weight-bold ml-1 ml-md-4">
-                <a href="{{ entry.url }}">{{ entry.title }}</a>
+                <a href="{{ entry.url }}">{{ forloop.index }}. {{ entry.title }}</a>
               </h6>
             {% elsif entry.title %}
-              <h6 class="title font-weight-bold ml-1 ml-md-4">{{ entry.title }}</h6>
+              <h6 class="title font-weight-bold ml-1 ml-md-4">{{ forloop.index }}. {{ entry.title }}</h6>
             {% endif %}
 
             {% if entry.awarder %}
               <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.awarder }}</h6>
+            {% endif %}
+
+            {% if entry.authors %}
+              <h6 class="ml-1 ml-md-4" style="font-size: 0.9rem">
+                {% for author in entry.authors %}
+                  {%- if forloop.first -%}{{ author }}{%- else %}, {{ author }}{%- endif -%}
+                {% endfor %}
+              </h6>
             {% endif %}
 
             {% if entry.summary %}

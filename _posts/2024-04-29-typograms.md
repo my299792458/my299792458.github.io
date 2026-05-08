@@ -3,9 +3,10 @@ layout: post
 title: a post with typograms
 date: 2024-04-29 23:36:10
 description: this is what included typograms code could look like
-tags: formatting diagrams
-categories: sample-posts
+tags: 
+categories: 
 typograms: true
+published: false  # ← これを追加
 ---
 
 This is an example post with some [typograms](https://github.com/google/typograms/) code.

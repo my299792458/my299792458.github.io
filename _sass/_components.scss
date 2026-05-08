@@ -59,6 +59,7 @@ ul.task-list input[type="checkbox"] {
   width: 100%;
 
   .more-info {
+    font-size: 0.8rem;
     margin-bottom: 5px;
     margin-top: 5px;
     font-family: monospace;
@@ -108,6 +109,11 @@ ul.task-list input[type="checkbox"] {
         background-color: var(--global-theme-color) !important;
       }
     }
+
+    // Add spacing between publication items in CV
+    .cv-publication-item {
+      margin-bottom: 1rem;
+    }
   }
 }
 
@@ -136,8 +142,31 @@ ul.task-list input[type="checkbox"] {
   }
 
   .card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+
+    figure {
+      margin: 0;
+      width: 100%;
+    }
+
+    .card-img-top,
     img {
       width: 100%;
+      max-width: 100%;
+      height: 180px;
+      object-fit: cover;
+      object-position: center center;
+      display: block;
+    }
+
+    .card-body {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
   }
 
@@ -149,6 +178,11 @@ ul.task-list input[type="checkbox"] {
   .grid-item {
     width: 250px;
     margin-bottom: 10px;
+  }
+
+  .card-title {
+    font-size: 1.2rem;
+    line-height: 1.25;
   }
 
   h2.category {
@@ -175,23 +209,23 @@ ul.task-list input[type="checkbox"] {
   text-align: center;
 
   .contact-icons {
-    font-size: 4rem;
+    font-size: 3rem;
 
     a {
       img {
-        width: 3.2rem;
-        height: 3.2rem;
-        margin-bottom: 1rem;
+        width: 2.0rem;
+        height: 2.0rem;
+        margin-bottom: 0.5rem;
       }
 
       svg {
-        width: 3.5rem;
-        height: 4rem;
-        margin-bottom: 0.5rem;
+        width: 2.625rem;
+        height: 3rem;
+        margin-bottom: 0.25rem;
 
         image {
-          width: 3.5rem;
-          height: 3.5rem;
+          width: 1.75rem;
+          height: 1.75rem;
         }
       }
 

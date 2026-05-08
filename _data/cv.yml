@@ -1,10 +1,10 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Yuto Miyatake / 宮武 悠人
+  label: Assistant Professor / 助教
+  email: miyatake@silicon.u-tokyo.ac.jp
+  location: Bunkyo-ku, Tokyo, Japan
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+#  summary: Assistant Professor at the University of Tokyo. My research focuses on designing optical devices, circuits, and systems on Silicon photonics platform.
 
   social_networks:
     - network: X
@@ -12,178 +12,569 @@ cv:
     - network: GitHub
       username: example
     - network: LinkedIn
-      username: example
-
+      username: yuto-miyatake-927b2b237
+      
   address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+    street: Takeda-Builing, 2-11-16 Yayoi
+    city: Bunkyo-ku
+    region: Tokyo
+    postalCode: 113-0032
+    countryCode: JP
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Kagawa Prefectural Kanonji Daiichi High School / 香川県立観音寺第一高等学校
+        location: Kagawa, Japan
+        url: https://www.kagawa-edu.jp/kanich02/
+        studyType: High School Diploma / 卒業
+        start_date: 2011
+        end_date: 2014
         highlights:
-          - Description 1.
-          - Description 2.
+          - General Course (Full-time) 
+          - 全日制課程 普通科
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: The University of Tokyo / 東京大学
+        location: Tokyo, Japan
+        url: https://www.u-tokyo.ac.jp/
+        studyType: Bachelor's Program (Junior Division) / 前期課程
+        start_date: 2015
+        end_date: 2017
         highlights:
-          - Description 1.
-          - Description 2.
+          - Natural Science I, Junior Division, College of Arts and Sciences 
+          - 教養学部前期課程 理科一類
+
+      - institution: The University of Tokyo / 東京大学
+        location: Tokyo, Japan
+        url: https://www.u-tokyo.ac.jp/
+        area: Electrical Engineering and Information Systems / 電気系工学
+        studyType: Bachelor of Engineering / 学士（工学）
+        start_date: 2017
+        end_date: 2019
+        supervisor: Prof. Mitsuru Takenaka / 竹中 充 教授
+        thesis_title: "人工知能を用いたグレーティングカプラ設計に関する研究"
+        highlights:
+          - Department of Information and Communication Engineering, Faculty of Engineering
+          - 工学部 電子情報工学科
+
+      - institution: The University of Tokyo / 東京大学
+        location: Tokyo, Japan
+        url: https://www.u-tokyo.ac.jp/
+        area: Electrical Engineering and Information Systems / 電気系工学
+        studyType: Master of Engineering / 修士（工学）
+        start_date: 2019
+        end_date: 2021
+        supervisor: Prof. Mitsuru Takenaka / 竹中 充 教授
+        thesis_title: "Research on Efficient Grating Coupler and Optical Switch based on Phase Change Material for Programmable Photonic Circuit / プログラマブル光回路のための高効率グレーティングカプラおよび相変化材料光スイッチに関する研究"
+        highlights:
+          - Department of Electrical Engineering and Information Systems, Graduate School of Engineering 
+          - 大学院工学系研究科 電気系工学専攻
+
+      - institution: The University of Tokyo / 東京大学
+        location: Tokyo, Japan
+        url: https://www.u-tokyo.ac.jp/
+        area: Electrical Engineering and Information Systems / 電気系工学
+        studyType: Ph.D. in Engineering / 博士（工学）
+        start_date: 2021
+        end_date: 2024
+        supervisor: Prof. Mitsuru Takenaka / 竹中 充 教授
+        thesis_title: "Research on Programmable Photonic Integrated Circuits Based on Optical Modulators with Phase Change Materials and Artificial Intelligence-Aided Design / 相変化材料光変調器と人工知能設計を用いたプログラマブル光集積回路に関する研究"
+        highlights:
+          - Department of Electrical Engineering and Information Systems, Graduate School of Engineering 
+          - 大学院工学系研究科 電気系工学専攻
+
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: The University of Tokyo / 東京大学
+        position: Assistant Professor / 助教
+        location: Tokyo, Japan
+        url: https://www.u-tokyo.ac.jp/focus/en/people/k0001_05588.html
+        start_date: 2024
+        end_date: Current
         highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Department of Electrical Engineering and Information Systems, Graduate School of Engineering
+          - 大学院工学系研究科 電気系工学専攻
 
     Awards:
-      - title: Nobel Prize in Physics
+      - title: Excellent Master's Thesis Award / 優秀修士論文賞
         authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+          - Yuto Miyatake / 宮武 悠人
+        date: 2021-03
+        awarder: The University of Tokyo
+        summary: Paper title "Research on Efficient Grating Coupler and Optical Switch based on Phase Change Material for Programmable Photonic Circuit"
 
-      - title: Max Planck Medal
+      - title: The 21st IEEE EDS Japan Joint Chapter Student Award (IEDM) 
         authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+          - Yuto Miyatake / 宮武 悠人
+        date: 2023-02
+        awarder: IEEE Electron Devices Society Japan Joint Chapter
+        url: https://www.ieee-jp.org/section/tokyo/chapter/ED-15/ed15_award.htm
+        summary: Record-low Loss Non-volatile Mid-infrared PCM Optical Phase Shifter based on Ge2Sb2Te3S2"
+
+      - title: Excellent Doctoral Dissertation Award / 優秀博士論文賞
+        authors:
+          - Yuto Miyatake / 宮武 悠人
+        date: 2024-03
+        awarder: The University of Tokyo
+        summary: Paper title "Research on Programmable Photonic Integrated Circuits Based on Optical Modulators with Phase Change Materials and Artificial Intelligence-Aided Design"
+
+      - title: SSDM Young Researcher Award
+        authors:
+          - Yuto Miyatake / 宮武 悠人
+        date: 2025-09
+        awarder: 2025 International Conference on Solid State Devices and Materials Organizing Committee
+        url: https://ssdm.jp/awards.html
+        summary: Paper title "Experimental Demonstration of Compact, Low-loss, and Broadband 2×2 Si Optical Coupler Designed by CMA-ES"
+
+      - title: The 49th Yasujirou Niwa Memorial Paper Award / 第49回丹羽保次郎記念論文賞
+        authors:
+          - Yuto Miyatake / 宮武 悠人
+        date: 2026-02
+        awarder: Tokyo Denki University / 東京電機大学
+        url: https://www.dendai.ac.jp/about/tdu/activities/research/niwa.html
+        summary: Paper title "Photonic matrix-vector multiplication with low-insertion-loss and non-volatile Ge2Sb2Te3S2 intensity modulators"
+
+      - title: 47th JSAP Outstanding Paper Award (JSAP Young Scientist Award) / 第47回応用物理学会論文奨励賞
+        authors:
+          - Yuto Miyatake / 宮武 悠人
+        date: 2026-03
+        awarder: Japanese Society of Applied Physics / 応用物理学会
+        url: https://www.jsap.or.jp/outstanding-paper-award/recipients47
+        summary: Paper title "Compact, low-loss, and broadband 2×2 Si optical coupler designed by covariance matrix adaptation evolution strategy"
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - bibkey: "MIYATAKE_2020_JJAP"
+        year: 2020
+        category: "Journal Papers (First author)"
+      
+      - bibkey: "MIYATAKE_2022_OME"
+        year: 2022
+        category: "Journal Papers (First author)"
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+      - bibkey: "MIYATAKE_2023_TED"
+        year: 2023
+        category: "Journal Papers (First author)"
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+      - bibkey: "MIYATAKE_2023_OE"
+        year: 2023
+        category: "Journal Papers (First author)"
+
+      - bibkey: "MIYATAKE_2024_JLT"
+        year: 2024
+        category: "Journal Papers (First author)"
+
+      - bibkey: "MIYATAKE_2024_JJAP"
+        year: 2024
+        category: "Journal Papers (First author)"
+
+      - bibkey: "MIYATAKE_2025_OME"
+        year: 2025
+        category: "Journal Papers (First author)"
+
+
+
+      - bibkey: "ZHAO_2021_OME"
+        year: 2021
+        category: "Journal Papers (Co-author)"
+
+      - bibkey: "TAKENAKA_2022_ECST"
+        year: 2022
+        category: "Journal Papers (Co-author)"
+
+      - bibkey: "OCHIAI_2022_NCOM"
+        year: 2022
+        category: "Journal Papers (Co-author)"
+
+      - bibkey: "SAKUMOTO_2024_JJAP"
+        year: 2024
+        category: "Journal Papers (Co-author)"
+
+      - bibkey: "TAKI_2024_NCOM"
+        year: 2024
+        category: "Journal Papers (Co-author)"
+
+      - bibkey: "WAKITA_2024_JLT"
+        year: 2024
+        category: "Journal Papers (Co-author)"
+
+      - bibkey: "KOMATSU_2026_OE"
+        year: 2026
+        category: "Journal Papers (Co-author)"
+
+
+
+      - bibkey: "MIYATAKE_2019_ISPEC"
+        year: 2019
+        category: "International Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2019_SSDM"
+        year: 2019
+        category: "International Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2020_ISPEC"
+        year: 2020
+        category: "International Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2020_ECOC"
+        year: 2020
+        category: "International Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2021_ISPEC"
+        year: 2021
+        category: "International Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2022_SSDM"
+        year: 2022
+        category: "International Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2022_ISPEC"
+        year: 2022
+        category: "International Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2022_IEDM"
+        year: 2022
+        category: "International Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2023_CLEO"
+        year: 2023
+        category: "International Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2023_ISPEC"
+        year: 2023
+        category: "International Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2023_ECOC"
+        year: 2023
+        category: "International Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2024_SSDM"
+        year: 2024
+        category: "International Conferences (First author)"
+
+
+      - bibkey: "NAKO_2020_VLSI"
+        year: 2020
+        category: "International Conferences (Co-author)"
+        
+      - bibkey: "TOPRASERTPONG_2020_NOLTA"
+        year: 2020
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "TANG_2021_OFC"
+        year: 2021
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2022_PSC"
+        year: 2022
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2022_ECS"
+        year: 2022
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2022_ISPEC"
+        year: 2022
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2023_OAPC"
+        year: 2023
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "SAKUMOTO_2023_SSDM"
+        year: 2023
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "WAKITA_2023_ECOC"
+        year: 2023
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "ZHANG_2023_ISPEC"
+        year: 2023
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "SAKUMOTO_2023_ISPEC"
+        year: 2023
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2024_IPC"
+        year: 2024
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "KOMATSU_2024_ECOC"
+        year: 2024
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "SAKUMOTO_2024_ISPEC"
+        year: 2024
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "KOMATSU_2024_ISPEC"
+        year: 2024
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "KOBAYASHI_2024_ISPEC"
+        year: 2024
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "MAKINO_2024_MRS"
+        year: 2024
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2025_PCSI"
+        year: 2025
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "KOBAYASHI_2025_CLEO"
+        year: 2025
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2025_CLEO"
+        year: 2025
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2025_OECC_PSC"
+        year: 2025
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "AKAZAWA_2025_ECOC"
+        year: 2025
+        category: "International Conferences (Co-author)"
+
+      - bibkey: "TANABE_2025_IPC"
+        year: 2025
+        category: "International Conferences (Co-author)"
+
+
+      - bibkey: "MIYATAKE_2020_JSAP-SPRING"
+        year: 2020
+        category: "Domestic Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2020_JSAP-AUTUMN"
+        year: 2020
+        category: "Domestic Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2021_JSAP-SPRING"
+        year: 2021
+        category: "Domestic Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2021_JSAP-AUTUMN"
+        year: 2021
+        category: "Domestic Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2022_JSAP-AUTUMN"
+        year: 2022
+        category: "Domestic Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2023_IEICE"
+        year: 2023
+        category: "Domestic Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2023_IEEJ"
+        year: 2023
+        category: "Domestic Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2023_JSAP-AUTUMN"
+        year: 2023
+        category: "Domestic Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2025_JSAP-SPRING"
+        year: 2025
+        category: "Domestic Conferences (First author)"
+
+      - bibkey: "MIYATAKE_2026_JSAP-SPRING"
+        year: 2026
+        category: "Domestic Conferences (First author)"
+
+
+      - bibkey: "NAKO_2019_JSAP-AUTUMN"
+        year: 2019
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "NAKO_2020_JSAP-SPRING"
+        year: 2020
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "NAKO_2020_IEICE"
+        year: 2020
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "NAKO_2020_JSAP-AUTUMN"
+        year: 2020
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "TANG_2021_JSAP-SPRING"
+        year: 2021
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2021_JSAP-SPRING"
+        year: 2021
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "SAKUMOTO_2023_JSAP-SPRING"
+        year: 2023
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "TAKI_2023_JSAP-SPRING"
+        year: 2023
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "ZHANG_2023_JSAP-AUTUMN"
+        year: 2023
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2023_PCOS"
+        year: 2023
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2024_LSJ"
+        year: 2024
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "ANDA_2024_JSAP-SPRING"
+        year: 2024
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "BHARDWAJ_2024_JSAP-AUTUMN"
+        year: 2024
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "KOMATSU_2024_JSAP-AUTUMN"
+        year: 2024
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "SAKUMOTO_2024_JSAP-AUTUMN"
+        year: 2024
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2024_JSAP-AUTUMN"
+        year: 2024
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "TAKENAKA_2024_JSAP-SPRING"
+        year: 2024
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "WAKITA_2025_JSAP-SPRING"
+        year: 2025
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "KOBAYASHI_2025_JSAP-SPRING"
+        year: 2025
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "AKAZAWA_2025_JSAP-AUTUMN"
+        year: 2025
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "TANG_2026_IEICE-SPRING"
+        year: 2026
+        category: "Domestic Conferences (Co-author)"
+
+      - bibkey: "KOBAYASHI_2026_JSAP-SPRING"
+        year: 2026
+        category: "Domestic Conferences (Co-author)"
+
+
+      - bibkey: "MIYATAKE_2026_BOOK"
+        year: 2026
+        category: "Books"
+
+
+
+    Patents:
+      - title: "光素子の設計方法、光素子の製造方法及び光素子の設計プログラム"
+        inventors:
+          - Mitsuru Takenaka / 竹中 充, Yuto Miyatake / 宮武 悠人, Shinichi Takagi / 高木 信一, Toprasertpong Kasidit / トープラサートポン カシディット
+        date: 2022-8-24
+        patent_number: 特願2022-133689(日本)
+
+      - title: "ＲＦフロントエンド回路"
+        inventors:
+          - Yuto Miyatake / 宮武 悠人, Tohru Ishihara / 石原 亨, Akio Higo / 肥後 昭男, Tetsuya Iizuka / 飯塚 哲也
+        date: 2025-12-25
+        patent_number: 特願2025-282914(日本)
+
+    Grants & Fellowships:
+      - name: 相変化材料を用いた超小型光スイッチに関する研究
+        highlights:
+          - Optics and Advanced Laser Science by Innovative Funds for Students (OASIS) / 東京大学光イノベーション基金奨学金
+        start_date: 2020-04-01
+        end_date: 2021-03-31
+        url: https://cuils.s.u-tokyo.ac.jp/oasis/
+
+      - name: 相変化材料を用いたプログラマブル光回路に関する研究
+        highlights:
+          - JSPS Research Fellowship for Young Scientists (DC1) / 特別研究員 (DC1)
+          - Research Fellow / 研究代表者
+        start_date: 2021-04-01
+        end_date: 2024-03-31
+        url: https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-22KJ0549
+
+      - name: シリコンフォトニクスで拓く光電セキュリティ技術基盤
+        highlights:
+          - JST PRESTO / JST さきがけ
+          - PRESTO Researcher (Principal Investigator) / さきがけ研究者（研究代表者）
+          - 領域 [光融合]光でつなぐ情報と物理の融合分野の開拓
+        start_date: 2025-10-01
+        end_date: 2029-03-31
+        url: https://www.jst.go.jp/kisoken/presto/project/1112116/1112116_2025.html
+
+
+    Media:
+      - name: "新しい相変化材料を用いた低損失不揮発光位相器を開発 ―シリコン光回路を用いた深層学習や量子計算への応用に期待―"
+        url: https://www.t.u-tokyo.ac.jp/press/pr2022-12-05-001
+        date: 2022-12
+
+      - name: "超高感度フォトトランジスタを開発 ―深層学習や量子計算用シリコン光回路の高速制御が可能に―"
+        url: https://www.t.u-tokyo.ac.jp/press/pr2022-12-12-001
+        date: 2022-12
+
+      - name: "深層学習に光コンピュータ技術を応用新材料を用いた光変調器と新規構造の光回路で行列演算を実証"
+        url: https://www.jsap.or.jp/docs/pressrelease/JSAP-2023autumn-chumoku-02.pdf
+        date: 2023-09
+
+      - name: "強誘電体二酸化ハフニウムジルコニウム中における不揮発屈折率変調を実証 ―プログラミング可能な光回路への応用に期待―"
+        url: https://www.t.u-tokyo.ac.jp/press/pr2024-05-10-001
+        date: 2024-05
+
+      - name: "宮武 悠人 助教がSSDM Young Researcher Awardを受賞されました"
+        url: https://www.t.u-tokyo.ac.jp/topics/tp2025-09-24-002
+        date: 2025-09
+
+      - name: "宮武 悠人 助教が第49回丹羽保次郎記念論文賞を受賞されました"
+        url: https://www.t.u-tokyo.ac.jp/topics/tp2026-03-03-001
+        date: 2026-03
+
+      - name: "宮武 悠人 助教が第47回応用物理学会論文賞（応用物理学会論文奨励賞）を受賞されました"
+        url: https://www.t.u-tokyo.ac.jp/topics/tp2026-03-17-001
+        date: 2026-03      
+
 
     Skills:
-      - name: Physics
-        level: Master
+      - name: Design of Semiconductor Photonics Devices
         icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+        description: Experience in the design of semiconductor photonics devices, involving various techniques such as optical simulations (finite-difference eigenmode method, finite-difference time-domain method, eigenmode expansion method, and beam propagation method), electrical simulations (TCAD), optimization methods (covariance matrix adaptation evolution strategy, particle swarm optimization, genetic algorithm, and simulated annealing), as well as drawing methods of GDS (Gdstk, Luceda IPKISS, Synopsys Optocompiler, and Cadence Virtuoso).
+
+      - name: Fabrication of Semiconductor Photonics Devices 
+        icon: fa-solid fa-hashtag
+        description: Experience in the fabrication of semiconductor photonics devices, involving various techniques such as deposition (chemical vapor deposition, atomic layer deposition, and sputtering), lithography (photolithography and electron beam-lithography), as well as etching (wet-etching, capacitively coupled plasma reactive ion etching, and inductively coupled plasma reactive ion etching).
+
+      - name: Evaluation of Semiconductor Photonics Devices 
+        icon: fa-solid fa-hashtag
+        description: Experience in the evaluation of semiconductor photonics devices, involving various techniques such as optical measurements (laser diode, tunable laser diode, super luminescent diode, amplified spontaneous emission light source, power meter, and optical spectrum analyzer), as well as electrical measurements (oscilloscope, source measurement unit, prove station, and semiconductor parameter analyzer).
+
+      - name: Programming Languages
+        icon: fa-solid fa-hashtag
+        description: Ansys Lumerical, RSoft, COMSOL, Sentaurus TCAD, Gdstk, Gdspy,Luceda IPKISS, Synopsys Optocompiler, Cadence Virtuoso, Blender
 
     Languages:
-      - name: German
-        summary: "Native speaker"
+      - name: Japanese
+        summary: "Native"
 
       - name: English
-        summary: "Fluent"
+        summary: "Business"
 
     Interests:
-      - name: Physics
+      - name: Integrated Photonics
         icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+        keywords: "Silicon Photonics, Photonic Integrated Circuits, Optical Modulators, Passive Device Design, Phase Change Materials"
 
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.

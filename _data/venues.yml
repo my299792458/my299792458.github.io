@@ -7,3 +7,40 @@
 
 "Vision":
   color: "#009f36"
+
+"JJAP":
+  url: https://iopscience.iop.org/journal/1347-4065
+  color: "#90ee90"
+
+"OME":
+  url: https://opg.optica.org/ome/home.cfm
+  color: "#4682b4"
+
+"OE":
+  url: https://opg.optica.org/oe/home.cfm
+  color: "#ff0000"
+
+"JLT":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=50
+  color: "#00bfff"
+
+"T-ED":
+  url: https://eds.ieee.org/publications/transactions-on-electron-devices
+  color: "#ffd700"
+
+"Nat. Commun.":
+  url: https://www.nature.com/ncomms/
+  color: "#ff4500"
+
+"JSAP":
+  url: https://www.jsap.or.jp/
+  color: "#808080"
+
+"ECOC":
+  color: "#9370db"
+
+"IEDM":
+  color: "#cd5c5c"
+
+"SSDM":
+  color: "#add8e6"

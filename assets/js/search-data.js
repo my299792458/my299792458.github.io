@@ -66,23 +66,7 @@ ninja.data = [{
             window.location.href = "/test-site/blog/2026/new-HP/";
           
         },
-      },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/test-site/books/samples/the_godfather/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
-          description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/test-site/news/samples/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
-          description: "",
-          section: "News",},{id: "projects-photonic-passive-devices-designed-by-cma-es",
+      },{id: "projects-photonic-passive-devices-designed-by-cma-es",
           title: 'Photonic Passive Devices Designed by CMA-ES',
           description: "進化戦略を用いた光受動素子の設計",
           section: "Projects",handler: () => {

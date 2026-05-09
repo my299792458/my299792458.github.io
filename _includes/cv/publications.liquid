@@ -36,20 +36,19 @@
     {% comment %} Collect entries for this category and sort by year ascending {% endcomment %}
     {% assign category_entries = entries | where: "category", category | sort: "year" %}
 
-    {% assign category_bibkeys = "" %}
-    {% for entry in category_entries %}
-      {% if entry.bibkey %}
-        {% if category_bibkeys != "" %}
-          {% assign category_bibkeys = category_bibkeys | append: "|" %}
+    {% comment %}
+      Render BibTeX entries one-by-one in category_entries order (year ascending = oldest first).
+      A single {% bibliography %} with a compound query can be re-sorted by jekyll-scholar defaults.
+      Each call emits its own &lt;ol&gt;, so wrap the group for CSS counters that produce one sequence per category.
+    {% endcomment %}
+    <div class="cv-bibliography-group">
+      {% for entry in category_entries %}
+        {% if entry.bibkey %}
+          {% assign bib_query = "@*[key=" | append: entry.bibkey | append: "]*" %}
+          {% bibliography --query {{ bib_query }} --template bib_cv --group_by none %}
         {% endif %}
-        {% assign category_bibkeys = category_bibkeys | append: "@*[key=" | append: entry.bibkey | append: "]" %}
-      {% endif %}
-    {% endfor %}
-
-    {% if category_bibkeys != "" %}
-      <!-- BibTeX entries for this category -->
-      {% bibliography --query {{ category_bibkeys }} --template bib_cv --group_by none --sort_by year --order ascending %}
-    {% endif %}
+      {% endfor %}
+    </div>
 
     {% comment %} Manual YAML entries for this category {% endcomment %}
     {% for entry in category_entries %}

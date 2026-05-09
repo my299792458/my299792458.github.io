@@ -218,3 +218,34 @@ ul.timeline li::before {
      color: var(--global-text-color);
 }
 */
+
+/*****************************
+ * CV bibliography: sequential numbering across multiple {% bibliography %} tags
+ * (each tag emits its own <ol>, which would otherwise restart at 1).
+ *****************************/
+
+.cv-bibliography-group {
+  counter-reset: cv-pub-counter;
+
+  ol.bibliography {
+    list-style: none;
+    margin: 0;
+    padding-left: 0;
+  }
+
+  ol.bibliography > li {
+    counter-increment: cv-pub-counter;
+    list-style: none;
+    position: relative;
+    padding-left: 2.25rem;
+  }
+
+  ol.bibliography > li::before {
+    content: counter(cv-pub-counter) ".";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 700;
+    color: var(--global-theme-color);
+  }
+}

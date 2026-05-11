@@ -32,7 +32,7 @@ Yuto Miyatake was born in <a href="https://maps.app.goo.gl/buS4P2TYxjTpz6U99" ta
 
 He received the B.E. degree in information and communication engineering, and the M.E. and Ph.D. degrees in electrical engineering from The University of Tokyo, Tokyo, Japan, in 2019, 2021, and 2024, respectively. 
 
-During his doctoral research, he investigated programmable photonic integrated circuits based on phase-change material-integrated optical modulators and artificial intelligence-aided design. 
+During his doctoral research, he investigated programmable photonic integrated circuits based on phase-change material-based optical modulators and artificial intelligence-aided design. 
 From 2021 to 2024, he was a Research Fellow of the Japan Society for the Promotion of Science (JSPS). 
 
 In 2024, he joined the Department of Electrical Engineering and Information Systems at The University of Tokyo as an Assistant Professor. 

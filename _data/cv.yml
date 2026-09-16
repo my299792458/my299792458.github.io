@@ -489,6 +489,11 @@ cv:
         year: 2026
         category: "Domestic Conferences (Co-author)"
 
+      - bibkey: "ZIBOWANG_2026_IEICE-AUTUMN"
+        year: 2026
+        category: "Domestic Conferences (Co-author)"
+        
+
       - bibkey: "MIYATAKE_2026_BOOK"
         year: 2026
         category: "Books"

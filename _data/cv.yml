@@ -250,6 +250,10 @@ cv:
         year: 2024
         category: "International Conferences (First author)"
 
+      - bibkey: "MIYATAKE_2026_SSDM"
+        year: 2026
+        category: "International Conferences (First author)"
+
 
       - bibkey: "NAKO_2020_VLSI"
         year: 2020
@@ -477,6 +481,9 @@ cv:
         year: 2026
         category: "Domestic Conferences (Co-author)"
 
+      - bibkey: "INOUE_2026_JSAP-AUTUMN"
+        year: 2026
+        category: "Domestic Conferences (Co-author)"
 
       - bibkey: "MIYATAKE_2026_BOOK"
         year: 2026

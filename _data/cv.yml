@@ -521,6 +521,12 @@ cv:
         date: 2025-12-25
         patent_number: 特願2025-282914(日本)
 
+      - title: "光電子回路による物理複製困難関数デバイス"
+        inventors:
+          - Yuto Miyatake / 宮武 悠人
+        date: 2026-09-30
+        patent_number: 特願2026-217367(日本)
+
     Grants & Fellowships:
       - name: 相変化材料を用いた超小型光スイッチに関する研究
         highlights:

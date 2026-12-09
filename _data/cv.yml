@@ -254,6 +254,10 @@ cv:
         year: 2026
         category: "International Conferences (First author)"
 
+      - bibkey: "MIYATAKE_2026_OPTICS"
+        year: 2026
+        category: "International Conferences (First author)"
+
 
       - bibkey: "NAKO_2020_VLSI"
         year: 2020
@@ -492,7 +496,11 @@ cv:
       - bibkey: "ZIBOWANG_2026_IEICE-AUTUMN"
         year: 2026
         category: "Domestic Conferences (Co-author)"
-        
+
+      - bibkey: "MAEKAWA_2026_SENSOR"
+        year: 2026
+        category: "Domestic Conferences (Co-author)"
+
 
       - bibkey: "MIYATAKE_2026_BOOK"
         year: 2026

@@ -521,10 +521,16 @@ cv:
         date: 2025-12-25
         patent_number: 特願2025-282914(日本)
 
+      - title: "ＲＦフロントエンド回路"
+        inventors:
+          - Yuto Miyatake / 宮武 悠人, Tohru Ishihara / 石原 亨, Akio Higo / 肥後 昭男, Tetsuya Iizuka / 飯塚 哲也
+        date: 2026-9-7
+        patent_number: 特願2026-201969(日本)
+
       - title: "光電子回路による物理複製困難関数デバイス"
         inventors:
           - Yuto Miyatake / 宮武 悠人
-        date: 2026-09-30
+        date: 2026-9-30
         patent_number: 特願2026-217367(日本)
 
     Grants & Fellowships:

@@ -96,6 +96,7 @@ cv:
 
     Awards:
       - title: Excellent Master's Thesis Award / 優秀修士論文賞
+        category: First author
         authors:
           - Yuto Miyatake / 宮武 悠人
         date: 2021-03
@@ -103,6 +104,7 @@ cv:
         summary: Paper title "Research on Efficient Grating Coupler and Optical Switch based on Phase Change Material for Programmable Photonic Circuit"
 
       - title: The 21st IEEE EDS Japan Joint Chapter Student Award (IEDM) 
+        category: First author
         authors:
           - Yuto Miyatake / 宮武 悠人
         date: 2023-02
@@ -111,6 +113,7 @@ cv:
         summary: Record-low Loss Non-volatile Mid-infrared PCM Optical Phase Shifter based on Ge2Sb2Te3S2"
 
       - title: Excellent Doctoral Dissertation Award / 優秀博士論文賞
+        category: First author
         authors:
           - Yuto Miyatake / 宮武 悠人
         date: 2024-03
@@ -118,6 +121,7 @@ cv:
         summary: Paper title "Research on Programmable Photonic Integrated Circuits Based on Optical Modulators with Phase Change Materials and Artificial Intelligence-Aided Design"
 
       - title: SSDM Young Researcher Award
+        category: First author
         authors:
           - Yuto Miyatake / 宮武 悠人
         date: 2025-09
@@ -126,6 +130,7 @@ cv:
         summary: Paper title "Experimental Demonstration of Compact, Low-loss, and Broadband 2×2 Si Optical Coupler Designed by CMA-ES"
 
       - title: The 49th Yasujirou Niwa Memorial Paper Award / 第49回丹羽保次郎記念論文賞
+        category: First author
         authors:
           - Yuto Miyatake / 宮武 悠人
         date: 2026-02
@@ -134,6 +139,7 @@ cv:
         summary: Paper title "Photonic matrix-vector multiplication with low-insertion-loss and non-volatile Ge2Sb2Te3S2 intensity modulators"
 
       - title: 47th JSAP Outstanding Paper Award (JSAP Young Scientist Award) / 第47回応用物理学会論文奨励賞
+        category: First author
         authors:
           - Yuto Miyatake / 宮武 悠人
         date: 2026-03
@@ -141,10 +147,10 @@ cv:
         url: https://www.jsap.or.jp/outstanding-paper-award/recipients47
         summary: Paper title "Compact, low-loss, and broadband 2×2 Si optical coupler designed by covariance matrix adaptation evolution strategy"
 
-    Student Awards:
       - title: 速報ポスター賞
+        category: Co-author
         authors:
-          - 前川 浩紀（M2）
+          - 受賞者：前川 浩紀（M2）
         date: "2026"
         awarder: 第43回「センサ・マイクロマシンと応用システム」シンポジウム
         url: https://www.t.u-tokyo.ac.jp/topics/tp2026-12-21-003

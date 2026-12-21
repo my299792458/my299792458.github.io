@@ -141,6 +141,15 @@ cv:
         url: https://www.jsap.or.jp/outstanding-paper-award/recipients47
         summary: Paper title "Compact, low-loss, and broadband 2×2 Si optical coupler designed by covariance matrix adaptation evolution strategy"
 
+    Student Awards:
+      - title: 速報ポスター賞
+        authors:
+          - 前川 浩紀（M2）
+        date: "2026"
+        awarder: 第43回「センサ・マイクロマシンと応用システム」シンポジウム
+        url: https://www.t.u-tokyo.ac.jp/topics/tp2026-12-21-003
+        summary: 「薄膜SOI MEMSにおけるBOX層応力緩和に起因する座屈機構の解析」
+
     Publications:
       - bibkey: "MIYATAKE_2020_JJAP"
         year: 2020
